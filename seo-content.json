@@ -1,0 +1,69 @@
+{
+  "origin": "https://templesnearme.pages.dev",
+  "siteName": "Temples Near Me",
+  "slug": "temple-visit-planning-guide",
+  "categoryLabel": "temple",
+  "kicker": "Temple visit planning",
+  "title": "Planning a Temple Visit in India: Timings, Etiquette and Travel Checks",
+  "description": "Plan a temple visit with practical checks for darshan timings, festival crowds, dress and entry rules, accessibility and transport.",
+  "intro": "Temple information changes by location, festival calendar, local administration and temple trust. A useful directory helps you discover nearby places; confirm darshan schedules, special entry rules and event notices through the temple's own official channel before travelling.",
+  "guideCardTitle": "Temple visit guide: darshan, festivals and visitor checks",
+  "guideCardDescription": "Prepare for a visit by checking local timings, crowd conditions, access and temple-specific rules.",
+  "sections": [
+    {
+      "heading": "Confirm darshan timings and special notices",
+      "body": "Do not assume every temple follows the same daily schedule. Some close during afternoon periods, adjust timings for rituals or festivals, or use separate queues and passes for special darshan. Check the temple trust or official administration notice for your date, especially during major festivals.",
+      "points": [
+        "Confirm opening and darshan times on the temple's own channel.",
+        "Check whether online booking or a token is required.",
+        "Ask whether mobile phones, cameras, footwear or bags are restricted.",
+        "Allow extra time for queues during weekends and festivals."
+      ]
+    },
+    {
+      "heading": "Plan access, transport and respectful conduct",
+      "body": "Look at the approach road, parking, public transport and walking distance from the drop-off point. Large complexes may have separate entrances for visitors, queues and service areas. Follow posted instructions, respect worshippers and staff, and avoid photographing restricted areas. If travelling with older visitors or children, confirm seating, drinking water and accessible routes.",
+      "points": [
+        "Identify the visitor entrance rather than relying on a map pin alone.",
+        "Carry water and essential medicines where permitted.",
+        "Use designated footwear storage and waste facilities.",
+        "Follow local dress, queue and photography rules."
+      ]
+    },
+    {
+      "heading": "Festival days need a different travel plan",
+      "body": "Festival processions, special pujas and temple events can create road closures, traffic controls and crowd restrictions. A routine map route may not reflect temporary arrangements. Read local administration notices, keep a meeting point in mind if travelling with a group and avoid pushing into dense crowds.",
+      "points": [
+        "Check the local district administration or temple trust notice.",
+        "Avoid blocking emergency routes or ritual pathways.",
+        "Keep children and older visitors with a companion.",
+        "Use only official channels for donations, tickets and special passes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How can I confirm temple darshan timings?",
+      "a": "Use the temple trust or official administration website, notice board or verified phone contact. Timings can vary by day, season, ritual and festival."
+    },
+    {
+      "q": "Do all temples allow photography?",
+      "a": "No. Photography, phones and bags may be restricted in sanctums or specific areas. Follow posted rules and staff instructions."
+    },
+    {
+      "q": "Should I book darshan online?",
+      "a": "Some temples use official online booking or timed tokens while others allow walk-ins. Check the specific temple's official channel before paying."
+    },
+    {
+      "q": "Are festival timings the same as normal days?",
+      "a": "Not necessarily. Special rituals, processions and crowd management can change entry arrangements. Confirm the event schedule before travelling."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ministry of Culture, Government of India",
+      "url": "https://indiaculture.gov.in/",
+      "note": "Background on heritage and cultural institutions; check the individual temple trust for live visitor rules."
+    }
+  ]
+}

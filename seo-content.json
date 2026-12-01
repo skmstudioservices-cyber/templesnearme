@@ -65,5 +65,66 @@
       "url": "https://indiaculture.gov.in/",
       "note": "Background on heritage and cultural institutions; check the individual temple trust for live visitor rules."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "temple-darshan-planning-entry-rules-and-accessibility-guide",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "temple",
+      "title": "Planning a Temple Visit: Darshan Information, Entry Rules and Accessibility",
+      "description": "Plan a respectful temple visit with checks for official darshan information, entry requirements, queues, facilities and accessibility.",
+      "intro": "A temple map pin can help you locate a complex, but it does not confirm darshan hours, queue arrangements, special entry rules or event closures. Temple schedules and visitor procedures vary by trust, date and festival, so confirm through the official temple or managing authority.",
+      "sections": [
+        {
+          "heading": "Confirm darshan timings and entry information",
+          "body": "Opening and darshan schedules may change for rituals, festivals, maintenance or crowd-management arrangements. Check the official temple notice or trust website and verify any ticket, registration or dress requirements. Do not rely on old social posts or third-party listings for a time-sensitive visit.",
+          "points": [
+            "Check official temple or trust notices close to the visit.",
+            "Confirm any booking, ticket or identification requirement.",
+            "Allow for festival or special-event crowd arrangements."
+          ]
+        },
+        {
+          "heading": "Plan the route, entrance and facilities",
+          "body": "Large temple complexes may have separate entrances for general visitors, booked entry, queues and service access. Check the approach road and ask about footwear storage, drinking water, toilets, wheelchair access and other facilities if needed. Follow signs and volunteer instructions on arrival.",
+          "points": [
+            "Confirm the correct gate and route to the visitor entrance.",
+            "Ask about accessibility and essential facilities before travelling.",
+            "Follow posted rules for footwear, bags and restricted areas."
+          ]
+        },
+        {
+          "heading": "Follow local customs and protect belongings",
+          "body": "Customs differ between temples and communities. Follow the instructions of the managing authority, dress respectfully according to local rules and avoid photography where restricted. Keep valuables secure in crowded areas and do not pay unofficial intermediaries for promised priority access.",
+          "points": [
+            "Follow local entry, dress and photography rules.",
+            "Keep belongings secure and use authorised storage where provided.",
+            "Use official booking and donation channels only."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does a temple listing show today's darshan hours?",
+          "a": "Not reliably. Timings can change for rituals, festivals and special events. Check the official temple or trust notice."
+        },
+        {
+          "q": "Do all temples require tickets or registration?",
+          "a": "No. Entry rules vary by temple and date. Confirm the current procedure through the managing authority."
+        },
+        {
+          "q": "How can I confirm accessibility before visiting?",
+          "a": "Contact the temple or trust to ask about the visitor entrance, ramps, seating and assistance."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ministry of Culture, Government of India",
+          "url": "https://indiaculture.gov.in/",
+          "note": "Background on heritage and cultural institutions; check the individual temple trust for live visitor rules."
+        }
+      ]
+    }
   ]
 }
